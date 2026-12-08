@@ -1,16 +1,16 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Zero-dependency ZPL to PNG renderer for the command line.",
     "homepage": "https://labelwright.xyz/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yigitbozyaka/labelwright/releases/download/v1.0.0/labelwright-1.0.0-win-x64.zip",
-            "hash": "780c5084adb8ba3a2baadbd087ec4a5ab01ecc4fb4707cb742f777813d27a2e8"
+            "url": "https://github.com/yigitbozyaka/labelwright/releases/download/v1.0.1/labelwright-1.0.1-win-x64.zip",
+            "hash": "e3968507d920108ecfe92fe9666a14a929964fa91b848468777cde962d3839d9"
         },
         "arm64": {
-            "url": "https://github.com/yigitbozyaka/labelwright/releases/download/v1.0.0/labelwright-1.0.0-win-arm64.zip",
-            "hash": "9ca5853362685d974df7e36eaae4fddad155305af52250eca368844f2f7bb02f"
+            "url": "https://github.com/yigitbozyaka/labelwright/releases/download/v1.0.1/labelwright-1.0.1-win-arm64.zip",
+            "hash": "1b92f4cfd18fb474112a1ec71a551b705c8e7f44139a892c8fea4845664474b8"
         }
     },
     "bin": "labelwright.exe",
